@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "paperscope": {
+      "url": "https://mcp.paperscope.ai/sse",
+      "headers": {
+        "Authorization": "Bearer YOUR_API_KEY"
+      }
+    }
+  }
+}
